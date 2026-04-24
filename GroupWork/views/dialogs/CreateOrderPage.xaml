@@ -1,0 +1,29 @@
+﻿<Window x:Class="GroupWork.views.dialogs.CreateOrderPage"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:GroupWork.views.dialogs"
+        mc:Ignorable="d"
+             Background="White"
+        Loaded="Window_Loaded"
+              xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
+        Title="ChangeTimeWindow" Height="350" Width="300">
+    <Grid Margin="20">
+        <StackPanel VerticalAlignment="Center">
+            <TextBlock Text="Жалоба"/>
+            <ComboBox Margin="0 0 0 20" VerticalAlignment="Top" Width="170" Height="20" Name="problemList" DisplayMemberPath="Option">
+            </ComboBox>
+
+            <TextBlock Text="Врач"/>
+            <ComboBox Margin="0 0 0 20" VerticalAlignment="Top" Width="170" Height="20" Name="doctorList"  DisplayMemberPath="User.Name">
+            </ComboBox>
+
+            <TextBlock Text="Дата"/>
+            <DatePicker x:Name="dateOrder" Width="200" Margin="10" 
+                                       materialDesign:HintAssist.Hint="Дата записи"/>
+
+            <Button x:Name="btnAuth" Content="Записаться" Height="30" Width="200" Click="saveBtn"  Foreground="White" />
+        </StackPanel>
+    </Grid>
+</Window>

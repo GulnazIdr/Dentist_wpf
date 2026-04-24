@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "dgSpecHash": "VxA3ato/Hec=",
+  "success": true,
+  "projectFilePath": "D:\\wpf\\GroupWork\\GroupWork\\GroupWork.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\gulnaz\\.nuget\\packages\\easycaptcha.wpf\\0.9.0.3\\easycaptcha.wpf.0.9.0.3.nupkg.sha512",
+    "C:\\Users\\gulnaz\\.nuget\\packages\\materialdesigncolors\\5.3.1-ci1271\\materialdesigncolors.5.3.1-ci1271.nupkg.sha512",
+    "C:\\Users\\gulnaz\\.nuget\\packages\\materialdesignthemes\\5.3.1-ci1271\\materialdesignthemes.5.3.1-ci1271.nupkg.sha512",
+    "C:\\Users\\gulnaz\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.0\\microsoft.extensions.dependencyinjection.abstractions.8.0.0.nupkg.sha512",
+    "C:\\Users\\gulnaz\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\8.0.0\\microsoft.extensions.logging.abstractions.8.0.0.nupkg.sha512",
+    "C:\\Users\\gulnaz\\.nuget\\packages\\microsoft.xaml.behaviors.wpf\\1.1.77\\microsoft.xaml.behaviors.wpf.1.1.77.nupkg.sha512",
+    "C:\\Users\\gulnaz\\.nuget\\packages\\npgsql\\10.0.1\\npgsql.10.0.1.nupkg.sha512",
+    "C:\\Users\\gulnaz\\.nuget\\packages\\system.diagnostics.diagnosticsource\\9.0.11\\system.diagnostics.diagnosticsource.9.0.11.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1701",
+      "level": "Warning",
+      "warningLevel": 1,
+      "message": "Пакет \"EasyCaptcha.Wpf 0.9.0.3\" был восстановлен с помощью \".NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1\", а не целевой платформы проекта \"net8.0-windows7.0\". Этот пакет может быть не полностью совместим с вашим проектом.",
+      "libraryId": "EasyCaptcha.Wpf",
+      "targetGraphs": [
+        "net8.0-windows7.0"
+      ]
+    }
+  ]
+}

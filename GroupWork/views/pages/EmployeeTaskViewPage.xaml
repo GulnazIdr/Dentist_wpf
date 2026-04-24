@@ -1,0 +1,24 @@
+﻿<Page x:Class="GroupWork.views.pages.EmployeeTaskViewPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:GroupWork.views.pages"
+      mc:Ignorable="d" 
+      Loaded="Page_Loaded"
+          Background="White"
+      xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
+       d:DesignWidth="900"
+      Title="EmployeeViewPage">
+    <Grid Margin="20">
+        <StackPanel HorizontalAlignment="Stretch">
+                <DataGrid  x:Name="dataGrid" AutoGenerateColumns="False"  >
+                    <DataGrid.Columns>
+                        <DataGridTextColumn IsReadOnly="True" Header="Пациент" Binding="{Binding Path=Project.Order.User.Name}" />
+                        <DataGridTextColumn IsReadOnly="True" Header="Задача" Binding="{Binding Path=Name}" />
+                    <DataGridTextColumn IsReadOnly="True" Header="Дата и время" Binding="{Binding Path=Project.Order.DateTime}" />
+                </DataGrid.Columns>
+                </DataGrid>
+            </StackPanel>
+    </Grid>
+</Page>

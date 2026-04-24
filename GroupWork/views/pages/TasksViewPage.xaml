@@ -1,0 +1,44 @@
+﻿<Page x:Class="GroupWork.views.pages.TasksViewPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:GroupWork.views.pages"
+      mc:Ignorable="d" 
+      Loaded="Page_Loaded"
+          Background="White"
+      xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
+       d:DesignWidth="900"
+      Title="EmployeeViewPage">
+    <Grid Margin="20">
+        <StackPanel>
+            <StackPanel HorizontalAlignment="Center"  Orientation="Horizontal">
+                <TextBlock  Text="Пациент" Margin="0 0 10 0"  />
+                <TextBlock x:Name="patientField"  />
+            </StackPanel>
+            <ComboBox Margin="0 20 0 20" VerticalAlignment="Top" Width="170" Height="20" Name="projectField" SelectionChanged="projectField_SelectionChanged" DisplayMemberPath="Option">
+            </ComboBox>
+
+            <StackPanel HorizontalAlignment="Stretch">
+            <DataGrid  x:Name="dataGrid" AutoGenerateColumns="False"  >
+                <DataGrid.Columns>
+                    <DataGridTextColumn IsReadOnly="True" Header="Задача" Binding="{Binding Path=Name}" />
+                    <DataGridTextColumn  IsReadOnly="True" Header="Сотрудник" Binding="{Binding Path=Employee.User.Name}"/>
+                        <DataGridTextColumn  IsReadOnly="True" Header="Должность" Binding="{Binding Path=Employee.JobPosition.Name}"/>
+                        <DataGridTextColumn IsReadOnly="True" Header="Дата и время" Binding="{Binding Path=Order.DateTime}" />
+                    </DataGrid.Columns>
+            </DataGrid>
+            
+            <StackPanel Orientation="Horizontal" Grid.Row="1"  Grid.Column="1" Margin="0 10 0 0">
+                    <Button x:Name="empBtn" Content="Поменять работника"  Foreground="White" 
+        Width="200" Height="30" Click="changeEmplBtn"/>
+
+                    <Button x:Name="taskBtn" Content="Поменять задачу" Margin="10 0 0 0"  Foreground="White" 
+        Width="200" Height="30"
+Click="changeTaskBtn"/>
+            </StackPanel>
+
+        </StackPanel>
+        </StackPanel>
+    </Grid>
+</Page>
